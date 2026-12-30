@@ -23,3 +23,29 @@ log/
 # Operating system
 .DS_Store
 Thumbs.db
+
+# Local documentation publication history
+/.docs-sync/
+
+# Personal instructions, learning records and machine-specific setup
+/AGENTS.md
+/docs/inbox-archive/
+/docs/progress.md
+/docs/environment.md
+/docs/setup-report.md
+/docs/engineering-decisions.md
+/inbox/
+
+# Local WSL and Windows publication tooling
+/scripts/docs-sync/
+/scripts/sync_docs.py
+/tests/test_sync_docs.py
+
+# Credentials and private keys
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
