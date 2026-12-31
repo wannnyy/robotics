@@ -1,0 +1,13 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+    <title>Square flight review</title><style>body{background:#091625;color:#c7d7e8;font:16px/1.5 system-ui;margin:4% auto;padding:0 4%;max-width:950px}
+    h1,strong{color:white}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px}
+    div,article{background:#11283c;border-radius:12px;padding:16px}strong{display:block;font-size:1.6em}
+    svg{width:100%;max-width:580px;display:block;margin:auto}table{width:100%;text-align:right}td,th{padding:8px;border-bottom:1px solid #395164}
+    </style>FLIGHT LAB &nbsp; / &nbsp; PX4 SITL / partial<h1>10 m square flight review</h1><p>Largest horizontal distance from the active segment was 0.018 m on leg 1 at 19.68 s.</p><section><div>Altitude RMSE<strong>0.005 m</strong></div><div>Peak horizontal speed<strong>0.02 m/s</strong></div><div>Horizontal path<strong>0.02 m</strong></div><div>Peak cross-track<strong>0.006 m</strong></div><div>Forward overshoot<strong>0.000 m</strong></div><div>Landing offset<strong>Unavailable</strong></div></section>
+    <h2>North up · East right</h2><article><span style="color:#ffa844">Dashed plan</span> / <span style="color:#36ded1">Recorded track</span> / <span style="color:#fc647d">Largest deviation</span>
+    <svg viewBox="0 0 600 600"><polyline fill="none" stroke="#ffa844" stroke-width="3" stroke-dasharray="8 5" points="91.67,508.33 91.67,91.67 508.33,91.67 508.33,508.33 91.67,508.33"/><polyline fill="none" stroke="#36ded1" stroke-width="3" stroke-dasharray="none" points="91.84,509.08 91.82,509.03 91.78,508.96 91.73,508.89 91.67,508.84 91.61,508.79 91.55,508.74 91.50,508.69 91.45,508.63 91.44,508.54 91.44,508.44 91.47,508.32"/><circle cx="91.84228678544363" cy="509.07958348592126" r="7" fill="#fc647d"/><text x="100.66666666666666" y="498.33333333333337" fill="white">A</text><text x="100.66666666666666" y="81.66666666666666" fill="white">B</text><text x="517.3333333333334" y="81.66666666666666" fill="white">C</text><text x="517.3333333333334" y="498.33333333333337" fill="white">D</text></svg></article>
+    <h2>Peak horizontal errors in metres</h2><table><tr><th>Leg</th><th>Cross-track</th><th>Overshoot</th><th>Segment distance</th></tr><tr><td>1</td><td>0.006</td><td>0.000</td><td>0.018</td></tr></table>
+    <p>12 navigation samples · 0 gaps over 0.35 s. Path length excludes gaps. The plot joins successive samples.
+    Altitude errors use the starting hover height. Landing offset compares the final disarmed position to the hover origin.
+    Overshoot counts travel past the target along the active leg only. All peaks are sampled estimates.</p>
+    <small>square_D1_20261231_210124_743965.csv</small>
